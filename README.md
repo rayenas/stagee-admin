@@ -1,6 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Stagee Admin • Delivery System Dashboard
+
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=nextdotjs)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A518-brightgreen?logo=node.js)](https://nodejs.org/)
+[![npm](https://img.shields.io/badge/npm-%E2%89%A910-red?logo=npm)](https://www.npmjs.com/)
+
+A modern admin panel for a delivery system built with Next.js (App Router). It manages users (CRUD), shows rich user cards, provides search/sort, and includes a live map that visualizes user locations in real time. This UI connects to a Node.js backend (hosted in a separate repository).
+
+- GitHub repository: https://github.com/rayenas/stagee-admin
+
+## Table of Contents
+
+- Overview
+- Features
+- Screenshots
+- Tech Stack
+- Getting Started
+  - Prerequisites
+  - Installation
+  - Running Locally
+- Project Structure
+- API and Data Flow
+- Available Scripts
+- License
+
+---
+
+## Overview
+
+This admin app is focused on user management and operational visibility:
+
+- Clean, responsive UI with a professional dashboard shell
+- User list with rich cards (initials, name, email, ID, last location, “Updated X ago”)
+- Search and sorting for quick filtering
+- Create, edit, and delete users
+- Live Map to see users’ latest known locations (client-side polling)
+- Friendly loading and error states
+
+## Features
+
+- Users
+  - List, search, and sort by name or last updated
+  - View user detail with last known location and quick map link
+  - Create, edit, and delete users
+  - Copy email, open location in Google Maps
+- Live Map
+  - Real-time visualization of all users with locations
+  - Adjustable polling interval and “live updates” toggle
+- UX
+  - Polished, responsive layout
+  - Skeleton loaders and error boundaries
+
+## Screenshots
+
+(Add your screenshots under /docs and update the paths below.)
+
+- Dashboard: ![Dashboard](docs/screenshot-dashboard.png)
+- Users List: ![Users List](docs/screenshot-users.png)
+- Live Map: ![Live Map](docs/screenshot-map.png)
+
+## Tech Stack
+
+- Next.js (App Router)
+- React
+- Tailwind CSS (utility-first styling)
+- Leaflet + React Leaflet (maps)
+- Node.js backend (separate service) exposed via HTTP API
 
 ## Getting Started
+
+### Prerequisites
+
+- Node.js 18+ (recommended 18 LTS or newer)
+- npm (comes with Node.js)
+
+### Installation
+
+1) Clone the repository:
+```bash
+git clone https://github.com/rayenas/stagee-admin.git
+```
 
 First, run the development server:
 
